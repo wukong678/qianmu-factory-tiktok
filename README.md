@@ -106,8 +106,8 @@ Local rendering does not. Optional online AI/TTS features send only the text or 
 ## Related links
 
 - [Full operations guide (Gitee)](https://gitee.com/tiantian81166/qianmu-factory-tiktok)
-- [TikTok multi-account publishing (Gitee)](https://gitee.com/tiantian81166/tiktok-multi-account-publish)
-- [Comment lead radar (Gitee)](https://gitee.com/tiantian81166/qianmu-lead-radar)
+- [TikTok multi-account publishing (Gitee)](https://gitee.com/tiantian81166/tiktok-multi-account-publish) / [GitHub](https://github.com/wukong678/tiktok-multi-account-publish)
+- [Comment lead radar (Gitee)](https://gitee.com/tiantian81166/qianmu-lead-radar) / [GitHub](https://github.com/wukong678/qianmu-lead-radar)
 - [Product page](https://zy.xscrm.vip/p/qianmu)
 
 ## Keywords
