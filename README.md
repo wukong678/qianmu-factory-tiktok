@@ -187,7 +187,7 @@ Instagram 和 TikTok 不完全是同一套内容逻辑。Instagram 除了推荐�
 | [工厂内容中台](https://gitee.com/tiantian81166/factory-content-middle-platform) | 素材、成片和账号版本怎么管 |
 | [海外经销商开发视频](https://gitee.com/tiantian81166/overseas-dealer-video-kit) | 经销商招募、代理开发和渠道内容 |
 
-同名仓库在 GitHub 和 GitCode 同步：GitHub 账号 `wukong678`，GitCode 账号 `xianshengzaixian`。
+同名仓库在 GitHub 和 GitCode 同步：[GitHub 项目列表](https://github.com/wukong678?tab=repositories) ｜ [GitCode 项目列表](https://gitcode.com/xianshengzaixian)。
 
 ![千幕多素材混剪与多条口播文案界面](screenshots/千幕多素材混剪五条文案.png)
 
