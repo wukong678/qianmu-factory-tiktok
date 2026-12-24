@@ -171,6 +171,23 @@ Instagram 和 TikTok 不完全是同一套内容逻辑。Instagram 除了推荐�
 | [制造业短视频获客](制造业短视频获客/README.md) | 想用内容获取询盘、建立工厂信任的外贸团队 |
 | [批量生成视频软件怎么选](批量生成视频软件怎么选/README.md) | 正在比较工具、准备采购的负责人 |
 | [工厂短视频选题模板](工厂短视频选题模板/README.md) | 缺选题、缺开头、缺脚本的运营 |
+| [关键词地图](关键词地图.md) | 要按出海、运营、工具、渠道分组做内容的人 |
+
+## 出海内容项目矩阵
+
+这些项目各自讲一个场景，内容同步在 Gitee、GitHub 和 GitCode。软件功能边界统一：内容生产和成品归档是当前能力，自动发布、评论和私信管理仍在开发计划里。
+
+| 项目 | 解决什么问题 |
+|---|---|
+| [工厂出海助手](https://gitee.com/tiantian81166/factory-go-global) | 工厂怎么用视频建立海外客户信任 |
+| [海外短视频运营](https://gitee.com/tiantian81166/overseas-shortvideo-ops) | 内容池、账号分工、日更和复盘 |
+| [YouTube Shorts 工厂矩阵](https://gitee.com/tiantian81166/youtube-shorts-factory) | 适合搜索和频道沉淀的竖屏内容 |
+| [跨境短视频本地化](https://gitee.com/tiantian81166/crossborder-video-localization) | 一套素材做不同市场、语言版本 |
+| [外贸B2B视频获客](https://gitee.com/tiantian81166/b2b-export-video-marketing) | 产品、工厂、工艺、交付和问答视频 |
+| [工厂内容中台](https://gitee.com/tiantian81166/factory-content-middle-platform) | 素材、成片和账号版本怎么管 |
+| [海外经销商开发视频](https://gitee.com/tiantian81166/overseas-dealer-video-kit) | 经销商招募、代理开发和渠道内容 |
+
+同名仓库在 GitHub 和 GitCode 同步：GitHub 账号 `wukong678`，GitCode 账号 `xianshengzaixian`。
 
 ![千幕多素材混剪与多条口播文案界面](screenshots/千幕多素材混剪五条文案.png)
 
